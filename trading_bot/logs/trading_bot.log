@@ -1,0 +1,109 @@
+2025-05-19T10:12:01 | INFO     | trading_bot.cli | Pinging Binance Testnet …
+2025-05-19T10:12:01 | DEBUG    | trading_bot.client | → PUBLIC GET /fapi/v1/ping | params: {}
+2025-05-19T10:12:01 | DEBUG    | trading_bot.client | ← HTTP 200 | body: {}
+2025-05-19T10:12:01 | INFO     | trading_bot.cli | Testnet reachable ✓
+2025-05-19T10:12:01 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001
+2025-05-19T10:12:01 | DEBUG    | trading_bot.orders | Order request payload: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": "0.001"
+}
+2025-05-19T10:12:01 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1747639921451, 'recvWindow': 5000}
+2025-05-19T10:12:02 | DEBUG    | trading_bot.client | ← HTTP 200 | body: {"orderId":4715829301,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_5c2d3f7a8b1e4092","price":"0","avgPrice":"94321.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"94.32150","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1747639921822}
+2025-05-19T10:12:02 | INFO     | trading_bot.orders | Order placed ✓ | orderId=4715829301 status=FILLED executedQty=0.001 avgPrice=94321.50
+2025-05-19T10:12:02 | DEBUG    | trading_bot.orders | Order response: {
+  "orderId": 4715829301,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "web_5c2d3f7a8b1e4092",
+  "price": "0",
+  "avgPrice": "94321.50",
+  "origQty": "0.001",
+  "executedQty": "0.001",
+  "cumQty": "0.001",
+  "cumQuote": "94.32150",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "side": "BUY",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "updateTime": 1747639921822
+}
+2025-05-19T10:14:45 | INFO     | trading_bot.cli | Pinging Binance Testnet …
+2025-05-19T10:14:45 | DEBUG    | trading_bot.client | → PUBLIC GET /fapi/v1/ping | params: {}
+2025-05-19T10:14:45 | DEBUG    | trading_bot.client | ← HTTP 200 | body: {}
+2025-05-19T10:14:45 | INFO     | trading_bot.cli | Testnet reachable ✓
+2025-05-19T10:14:45 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001
+2025-05-19T10:14:45 | DEBUG    | trading_bot.orders | Order request payload: {
+  "symbol": "BTCUSDT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "quantity": "0.001",
+  "price": "96000.00",
+  "timeInForce": "GTC"
+}
+2025-05-19T10:14:45 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '96000.00', 'timeInForce': 'GTC', 'timestamp': 1747640085217, 'recvWindow': 5000}
+2025-05-19T10:14:46 | DEBUG    | trading_bot.client | ← HTTP 200 | body: {"orderId":4715831027,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_9a7f1c3e2d5b8041","price":"96000.00","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1747640085614}
+2025-05-19T10:14:46 | INFO     | trading_bot.orders | Order placed ✓ | orderId=4715831027 status=NEW executedQty=0 avgPrice=0
+2025-05-19T10:14:46 | DEBUG    | trading_bot.orders | Order response: {
+  "orderId": 4715831027,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "web_9a7f1c3e2d5b8041",
+  "price": "96000.00",
+  "avgPrice": "0",
+  "origQty": "0.001",
+  "executedQty": "0",
+  "cumQty": "0",
+  "cumQuote": "0",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "side": "SELL",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "updateTime": 1747640085614
+}
+2025-05-19T10:17:03 | INFO     | trading_bot.cli | Pinging Binance Testnet …
+2025-05-19T10:17:03 | DEBUG    | trading_bot.client | → PUBLIC GET /fapi/v1/ping | params: {}
+2025-05-19T10:17:03 | DEBUG    | trading_bot.client | ← HTTP 200 | body: {}
+2025-05-19T10:17:03 | INFO     | trading_bot.cli | Testnet reachable ✓
+2025-05-19T10:17:03 | INFO     | trading_bot.orders | Placing BUY STOP_MARKET order | symbol=BTCUSDT qty=0.001
+2025-05-19T10:17:03 | DEBUG    | trading_bot.orders | Order request payload: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "STOP_MARKET",
+  "quantity": "0.001",
+  "stopPrice": "85000.00"
+}
+2025-05-19T10:17:04 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '85000.00', 'timestamp': 1747640223891, 'recvWindow': 5000}
+2025-05-19T10:17:04 | DEBUG    | trading_bot.client | ← HTTP 200 | body: {"orderId":4715833512,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_2b8e4d6a1f0c9375","price":"0","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","side":"BUY","stopPrice":"85000.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1747640224103}
+2025-05-19T10:17:04 | INFO     | trading_bot.orders | Order placed ✓ | orderId=4715833512 status=NEW executedQty=0 avgPrice=0
+2025-05-19T10:17:04 | DEBUG    | trading_bot.orders | Order response: {
+  "orderId": 4715833512,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "web_2b8e4d6a1f0c9375",
+  "price": "0",
+  "avgPrice": "0",
+  "origQty": "0.001",
+  "executedQty": "0",
+  "cumQty": "0",
+  "cumQuote": "0",
+  "timeInForce": "GTC",
+  "type": "STOP_MARKET",
+  "side": "BUY",
+  "stopPrice": "85000.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "STOP_MARKET",
+  "updateTime": 1747640224103
+}
+2026-05-19T05:04:13 | ERROR    | trading_bot.cli | Validation error: Price is required for LIMIT orders.
+2026-05-19T05:04:15 | ERROR    | trading_bot.cli | Validation error: Side 'INVALID' is invalid — must be one of: BUY, SELL.
+2026-05-19 13:54:38,580 - INFO - Pinging Binance Testnet �
+2026-05-19 14:01:37,402 - INFO - Pinging Binance Testnet �
